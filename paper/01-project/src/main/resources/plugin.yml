@@ -1,5 +1,14 @@
 name: HomePlugin
 version: '${version}'
 main: com.example.homeplugin.HomePlugin
-description: /home 傳送回自己的重生點，沒有重生點就回到世界出生點。
-api-version: '26.3'
+description: /home 傳送回重生點，沒有重生點時回到世界出生點
+api-version: '26.4'
+commands:
+  home:
+    description: 傳送回自己的重生點，沒有重生點時回到世界出生點
+    usage: /<command>
+    permission: homeplugin.home
+permissions:
+  homeplugin.home:
+    description: 允許使用 /home
+    default: true
