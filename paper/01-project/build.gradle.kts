@@ -13,7 +13,7 @@ repositories {
 }
 
 dependencies {
-    // 固定版本，升級時改這裡並同步 CLAUDE.md；26.4 目前只有 alpha 建置
+    // 固定版本，不使用 26.4.build.+ 這類會自動更新的寫法
     compileOnly("io.papermc.paper:paper-api:26.4.build.65-alpha")
 }
 
@@ -27,7 +27,7 @@ tasks.withType<JavaCompile>().configureEach {
 }
 
 tasks.processResources {
-    val props = mapOf("version" to version)
+    val props = mapOf("version" to project.version)
     inputs.properties(props)
     filteringCharset = "UTF-8"
     filesMatching("plugin.yml") {
