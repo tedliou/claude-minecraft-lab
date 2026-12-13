@@ -1,5 +1,5 @@
 name: HomePlugin
 version: '${version}'
 main: com.example.homeplugin.HomePlugin
-description: /home 傳送回自己的重生點，沒有重生點就回到世界出生點。
-api-version: '26.3'
+description: 輸入 /home 傳送回自己的重生點，沒有重生點就回到世界出生點。
+api-version: '26.4'
